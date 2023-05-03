@@ -4,8 +4,8 @@
   "description": "![Design preview for the Todo app coding challenge](./design/desktop-preview.jpg)",
   "source": "index.html",
   "scripts": {
-    "start": "parcel",
-    "build": "parcel build"
+    "start": "node init && parcel",
+    "build": "node init && parcel build"
   },
   "keywords": [],
   "author": "",
